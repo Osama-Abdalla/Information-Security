@@ -2,7 +2,7 @@
 <a href="https://linkedin.com/in/osama-abdalbagi-2081a2235/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-Welcome to my cybersecurity portfolio! I'm Osama, a dedicated and detail-oriented Cybersecurity Analyst with hands-on experience in Vulnerabilty Management, incident response, log analysis, and threat detection . I specialize in leveraging tools like Splunk, Wireshark, and various SIEM platforms to uncover vulnerabilities and strengthen digital defenses.
+I'm Osama, a dedicated and detail-oriented Cybersecurity and GRC enthusiast with a strong interest in Governance, Risk, and Compliance. I focus on information security risk management, security governance, regulatory compliance, and developing effective security policies and controls. I am passionate about applying frameworks and standards such as ISO 27001, NIST CSF, and other industry best practices to help organizations manage risks, strengthen their security posture, and achieve compliance.
 
 ## Objective
 ### This repository is a curated space to showcase my cybersecurity projects, research, and practical labs. My goals are to:
